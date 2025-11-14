@@ -1,0 +1,10 @@
+@import "tailwindcss";
+.holder{
+background-image: url('https://media.gettyimages.com/id/1173722193/video/abstract-cube-backgrounds-loopable-elements-4k-resolution.jpg?s=640x640&k=20&c=bCoybN0tnv9aTuebR6Uv9--hIxsCMyalxSvIEEa2JgY=');
+background-size: cover;
+background-position: center;
+box-shadow: 0 4px 6px rgba(0,0,0,1);
+}
+body{
+    background-color: bisque;
+}
